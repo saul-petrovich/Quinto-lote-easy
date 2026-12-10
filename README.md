@@ -78,7 +78,7 @@ Metodos que use:
 ## Evidencia
 
 ![Evidencia Binary Watch](img/capturas/ejercicio-43.png)
-
+![Evidencia Binary Watch](img/capturas/ejercici0-43.png)
 
 
 # Ejercicio 44: Convert a Number to Hexadecimal
@@ -194,7 +194,7 @@ Mi solucion funciona asi:
 ## Evidencia
 
 ![Evidencia Third Maximum Number](img/capturas/ejercicio-47.png)
-
+![Evidencia Third Maximum Number](img/capturas/ejercici0-47.png)
 
 
 
